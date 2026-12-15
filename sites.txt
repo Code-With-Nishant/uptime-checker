@@ -1,0 +1,7 @@
+# One website URL per line. Lines starting with # are comments.
+https://www.google.com
+https://www.github.com
+https://www.python.org
+https://www.wikipedia.org
+https://www.microsoft.com
+https://this-website-does-not-exist.invalid
